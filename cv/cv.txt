@@ -17,6 +17,11 @@ Start-up Research Fund, Beijing Institute of Mathematical Sciences and Applicati
 Research Grant, Ministry of Higher Education of France, 2005-2008.
 
 PUBLICATIONS
+Depth two and fiber functors
+Mainak Ghosh and Sébastien Palcoux
+Preprint · arXiv:2611.35477
+https://arxiv.org/abs/2611.35477
+
 Grothendieck rings of near-Tambara–Yamagami fusion categories
 Jingcheng Dong, Sébastien Palcoux and Kai Wang
 Preprint · arXiv:2610.35574
