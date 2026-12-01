@@ -143,6 +143,11 @@ Journal of Combinatorial Theory, Series A 157, 49–69 (2018)
 https://arxiv.org/abs/1604.06765
 
 AI-ASSISTED PUBLICATIONS (HEXAGON)
+Permutation algebras in fusion categories and weak group-theoreticity
+Sébastien Palcoux
+Hexagon:2612.00061 · 2026
+https://hexagonmath.org/2612.00061
+
 Spherical structures on fusion categories of rank six
 Sébastien Palcoux
 Hexagon:2611.01078v1 · 2026 · 112 pages
