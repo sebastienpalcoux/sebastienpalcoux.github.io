@@ -143,6 +143,11 @@ Journal of Combinatorial Theory, Series A 157, 49–69 (2018)
 https://arxiv.org/abs/1604.06765
 
 AI-ASSISTED PUBLICATIONS (HEXAGON)
+Riemann hypothesis in tensor categories: A fixed-field Robin bound for fusion categories
+Mainak Ghosh and Sébastien Palcoux
+Hexagon:2612.00332 · 2026 · 25 pages
+https://hexagonmath.org/2612.00332
+
 Permutation algebras in fusion categories and weak group-theoreticity
 Sébastien Palcoux
 Hexagon:2612.00061 · 2026
