@@ -150,17 +150,17 @@ https://hexagonmath.org/2612.00332
 
 Permutation algebras in fusion categories and weak group-theoreticity
 Sébastien Palcoux
-Hexagon:2612.00061 · 2026
+Hexagon:2612.00061 · 2026 · 44 pages
 https://hexagonmath.org/2612.00061
 
-Spherical structures on fusion categories of rank six
+Grothendieck rings of complex fusion categories: rank 6
 Sébastien Palcoux
-Hexagon:2611.01078v1 · 2026 · 112 pages
+Hexagon:2611.01078 · 2026 · 583 pages
 https://hexagonmath.org/2611.01078
 
 Grothendieck rings of complex fusion categories: rank 5
 Sébastien Palcoux
-Hexagon:2611.00986v2 · 2026 · 72 pages
+Hexagon:2611.00986 · 2026 · 72 pages
 https://hexagonmath.org/2611.00986
 
 Grothendieck rings of complex fusion categories: rank 4
@@ -197,3 +197,4 @@ Low-rank Grothendieck rings: an AI-assisted classification project, construction
 Sébastien Palcoux
 Hexagon:2610.00300 · 2026
 https://hexagonmath.org/2610.00300
+

@@ -96,7 +96,7 @@
   async function papers() {
     if (window.PALCOUX_PUBLICATIONS) return window.PALCOUX_PUBLICATIONS;
     if (!publicationData) {
-      publicationData = fetch('/assets/publications.json?v=20261204-categorical-robin').then(response => {
+      publicationData = fetch('/assets/publications.json?v=20261204-hexagon-updates').then(response => {
         if (!response.ok) throw new Error('Citation data unavailable');
         return response.json();
       }).catch(error => { publicationData = undefined; throw error; });
@@ -179,3 +179,4 @@
   window.PalcouxSite = {init, fusionPower};
   init();
 })();
+
