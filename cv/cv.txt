@@ -143,6 +143,11 @@ Journal of Combinatorial Theory, Series A 157, 49–69 (2018)
 https://arxiv.org/abs/1604.06765
 
 AI-ASSISTED PUBLICATIONS (HEXAGON)
+Noncommutative Grothendieck rings of complex fusion categories: rank 7
+Sébastien Palcoux
+Hexagon:2612.01122 · 2026 · 45 pages
+https://hexagonmath.org/2612.01122
+
 Riemann hypothesis in tensor categories: A fixed-field Robin bound for fusion categories
 Mainak Ghosh and Sébastien Palcoux
 Hexagon:2612.00332 · 2026 · 25 pages
