@@ -143,6 +143,26 @@ Journal of Combinatorial Theory, Series A 157, 49–69 (2018)
 https://arxiv.org/abs/1604.06765
 
 AI-ASSISTED PUBLICATIONS (HEXAGON)
+Grothendieck rings of complex fusion categories: rank 7
+Sébastien Palcoux
+Hexagon:2612.01766 · 2026 · 200 pages
+https://hexagonmath.org/2612.01766
+
+Weakly integral braided fusion categories of cube-free dimension
+Tinhinane Amina Azzouz, Sebastian Burciu, Jingcheng Dong and Sébastien Palcoux
+Hexagon:2612.01778 · 2026 · 17 pages
+https://hexagonmath.org/2612.01778
+
+Frobenius divisibility for fusion categories and their module categories
+Sebastian Burciu and Sébastien Palcoux
+Hexagon:2612.01644 · 2026 · 33 pages
+https://hexagonmath.org/2612.01644
+
+The Morita class of the Fibonacci Hecke category of type A₃
+Huixuan He, Zhengwei Liu and Sébastien Palcoux
+Hexagon:2612.01445 · 2026 · 26 pages
+https://hexagonmath.org/2612.01445
+
 Noncommutative Grothendieck rings of complex fusion categories: rank 7
 Sébastien Palcoux
 Hexagon:2612.01122 · 2026 · 45 pages
@@ -160,27 +180,27 @@ https://hexagonmath.org/2612.00061
 
 Grothendieck rings of complex fusion categories: rank 6
 Sébastien Palcoux
-Hexagon:2611.01078 · 2026 · 583 pages
+Hexagon:2611.01078 · 2026 · 98 pages
 https://hexagonmath.org/2611.01078
 
 Grothendieck rings of complex fusion categories: rank 5
 Sébastien Palcoux
-Hexagon:2611.00986 · 2026 · 72 pages
+Hexagon:2611.00986 · 2026 · 30 pages
 https://hexagonmath.org/2611.00986
 
 Grothendieck rings of complex fusion categories: rank 4
-Sébastien Palcoux
-Hexagon:2611.00645 · 2026 · 50 pages
+Jingcheng Dong, Sébastien Palcoux and Arnaud Plessis
+Hexagon:2611.00645 · 2026 · 11 pages
 https://hexagonmath.org/2611.00645
 
 Grothendieck rings of complex fusion categories: rank 3
 Sébastien Palcoux
-Hexagon:2611.00642 · 2026 · 10 pages
+Hexagon:2611.00642 · 2026 · 4 pages
 https://hexagonmath.org/2611.00642
 
 Grothendieck rings of complex fusion categories: rank 2
 Sébastien Palcoux
-Hexagon:2611.00641 · 2026 · 3 pages
+Hexagon:2611.00641 · 2026 · 2 pages
 https://hexagonmath.org/2611.00641
 
 Invariant tensor dimensions as Hamburger moments
@@ -200,6 +220,6 @@ https://hexagonmath.org/2611.00233
 
 Low-rank Grothendieck rings: an AI-assisted classification project, constructions, and open problems
 Sébastien Palcoux
-Hexagon:2610.00300 · 2026
+Hexagon:2610.00300 · 2026 · 4 pages
 https://hexagonmath.org/2610.00300
 
