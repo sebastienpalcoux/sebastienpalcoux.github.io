@@ -813,9 +813,10 @@ html:not(.js) .publication-search-tools .search-field, html:not(.js) .publicatio
 /* AI-assisted manuscripts are a subsection of Publications. */
 .home-publications-shortcut { margin: 0; }
 .home-publications-shortcut > a { display: inline-flex; align-items: center; gap: 14px; min-height: 44px; color: var(--indigo); font-size: 14px; text-decoration: underline; text-decoration-color: #b9b0cf; }
-.publication-top-link { margin-top: 0; margin-bottom: 25px; }
+.publication-top-link { display: flex; flex-wrap: wrap; gap: 4px 30px; margin-top: 0; margin-bottom: 25px; }
+#errata { scroll-margin-top: 88px; }
 .publication-top-link > a { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 11px; min-height: 44px; color: var(--indigo); font: 24px/1.4 var(--serif); border-bottom: 1px solid #b9b0cf; }
-.publication-top-link > a > span:first-child { font: 13px/1.6 var(--sans); color: var(--muted); }
+.publication-top-link > a > span:not([aria-hidden]) { font: 13px/1.6 var(--sans); color: var(--muted); }
 .home-guiding-question .classification-question h2 { font-size: 35px; }
 .home-guiding-question .classification-intro h3 { font: 29px/1.25 var(--serif); letter-spacing: -.02em; margin: 0 0 18px; }
 .home-guiding-question .classification-intro h3 a:hover { color: var(--gold); }
