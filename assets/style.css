@@ -740,13 +740,7 @@ body:has(#publications) .publication-year { padding-top: 18px; margin-top: 22px;
 .home-project .classification-intro h2 { font-size: 39px; margin-bottom: 17px; }
 .home-project .classification-intro > p:not(.eyebrow) { font-size: 15px; line-height: 1.75; }
 .home-project .classification-question h3 { font: 33px/1.22 var(--serif); letter-spacing: -.02em; margin-bottom: 17px; }
-.home-papers { padding-bottom: 46px; }
-.home-papers .section-heading { margin-bottom: 18px; }
-.home-papers .section-heading h2, .home-activities h2 { font-size: 37px; margin: 0; }
-.home-paper { padding: 19px 0 13px; border-top: 1px solid var(--line); }
-.home-paper h3 { font: 26px/1.25 var(--serif); letter-spacing: -.015em; margin-bottom: 9px; }
-.home-paper h3 a:hover { color: var(--gold); }
-.home-paper .pub-authors, .home-paper .pub-venue { font-size: 13px; margin-bottom: 3px; }
+.home-activities h2 { font-size: 37px; margin: 0; }
 .home-activities { padding-bottom: 52px; }
 .home-activities h2 { margin-bottom: 22px; }
 .home-activities > p { display: grid; grid-template-columns: 82px minmax(0,1fr) 104px; gap: 15px; align-items: baseline; border-top: 1px solid var(--line); margin: 0; padding: 16px 0; font-size: 14px; }
@@ -789,10 +783,7 @@ html:not(.js) .publication-search-tools .search-field, html:not(.js) .publicatio
   .home-project .classification-intro, .home-project .classification-question { padding: 26px; }
   .home-project .classification-question h3 { font-size: 29px; }
   .home-project .button { gap: 12px; padding-inline: 16px; }
-  .home-papers { padding-bottom: 32px; }
-  .home-papers .section-heading { gap: 10px; margin-bottom: 16px; }
-  .home-papers .section-heading h2, .home-activities h2 { font-size: 33px; }
-  .home-paper h3 { font-size: 25px; }
+  .home-activities h2 { font-size: 33px; }
   .home-activities { padding-bottom: 34px; }
   .home-activities > p { grid-template-columns: 1fr; gap: 3px; padding-block: 15px; }
   .home-activities small { margin-top: 3px; }
@@ -807,12 +798,9 @@ html:not(.js) .publication-search-tools .search-field, html:not(.js) .publicatio
   .home-hero .hero-visual, .publication-search-tools, .publication-search-state { display: none; }
   .home-project .classification-question h3 { font-size: 20pt; }
   .publication-year .pub-body h3 { font-size: 15pt; }
-  .home-paper { break-inside: avoid; }
 }
 
 /* Publication navigation and section headings. */
-.home-publications-shortcut { margin: 0; }
-.home-publications-shortcut > a { display: inline-flex; align-items: center; gap: 14px; min-height: 44px; color: var(--indigo); font-size: 14px; text-decoration: underline; text-decoration-color: #b9b0cf; }
 .publication-top-link { display: flex; flex-wrap: wrap; gap: 4px 30px; margin-top: 0; margin-bottom: 25px; }
 #errata { scroll-margin-top: 88px; }
 .publication-top-link > a { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 11px; min-height: 44px; color: var(--indigo); font: 24px/1.4 var(--serif); border-bottom: 1px solid #b9b0cf; }
@@ -843,7 +831,6 @@ html:not(.js) .publication-search-tools .search-field, html:not(.js) .publicatio
 .ai-project .pub-actions { gap: 9px 25px; }
 .ai-project .pub-actions > a, .ai-project .cite-button { font-size: 13px; }
 @media (max-width: 700px) {
-  .home-publications-shortcut > a { font-size: 13px; }
   .publication-top-link { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 18px; margin-bottom: 20px; }
   .publication-top-link > a { font-size: clamp(17px,5vw,22px); gap: 5px; }
   .publication-top-link > a > span[aria-hidden] { margin-left: auto; font-size: 16px; }
