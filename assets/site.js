@@ -49,20 +49,13 @@
       row.hidden = !matches;
       if (matches) count++;
     });
-    document.querySelectorAll('#publications .publication-year').forEach(group => {
-      const visibleCount = Array.from(group.querySelectorAll('.publication')).filter(row => !row.hidden).length;
+    document.querySelectorAll('#publications .publication-year, #publications .publication-group').forEach(group => {
+      const visibleCount = group.querySelectorAll('.publication:not([hidden])').length;
       group.hidden = visibleCount === 0;
-      const counter = group.querySelector('.year-count');
-      if (counter) counter.textContent = `${visibleCount} ${visibleCount === 1 ? 'paper' : 'papers'}`;
+      const counter = group.querySelector('.group-count, .year-count');
+      const noun = group.dataset.noun || 'paper';
+      if (counter) counter.textContent = visibleCount + ' ' + noun + (visibleCount === 1 ? '' : 's');
     });
-    const regularGroup = $('.regular-publications');
-    if (regularGroup) regularGroup.hidden = !Array.from(regularGroup.querySelectorAll('.publication')).some(row => !row.hidden);
-    const aiSection = $('#ai-assisted');
-    if (aiSection) {
-      const visibleCount = Array.from(aiSection.querySelectorAll('.publication')).filter(row => !row.hidden).length;
-      aiSection.hidden = visibleCount === 0;
-      aiSection.querySelector('.ai-section-count').textContent = `${visibleCount} Hexagon ${visibleCount === 1 ? 'paper' : 'papers'}`;
-    }
     const noun = selectedStatus === 'Preprint' ? (count === 1 ? 'preprint' : 'preprints')
       : selectedStatus === 'Published' ? (count === 1 ? 'paper' : 'papers')
       : (count === 1 ? 'publication' : 'publications');
@@ -96,7 +89,7 @@
   async function papers() {
     if (window.PALCOUX_PUBLICATIONS) return window.PALCOUX_PUBLICATIONS;
     if (!publicationData) {
-      publicationData = fetch('/assets/publications.json?v=20261221-burnside').then(response => {
+      publicationData = fetch('/assets/publications.json?v=20261221-sections').then(response => {
         if (!response.ok) throw new Error('Citation data unavailable');
         return response.json();
       }).catch(error => { publicationData = undefined; throw error; });
@@ -153,7 +146,7 @@
       selectedStatus = 'All'; selectedTopic = 'All'; $('#pub-search').value = '';
       filterPublications(); $('#pub-search').focus();
     }
-    if (event.target.closest('a[href="#ai-assisted"]') && $('#ai-assisted')) {
+    if (event.target.closest('a[data-section-link]') && $('#pub-search')) {
       selectedStatus = 'All'; selectedTopic = 'All'; $('#pub-search').value = '';
       filterPublications();
     }

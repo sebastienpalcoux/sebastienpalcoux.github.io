@@ -810,7 +810,7 @@ html:not(.js) .publication-search-tools .search-field, html:not(.js) .publicatio
   .home-paper { break-inside: avoid; }
 }
 
-/* AI-assisted manuscripts are a subsection of Publications. */
+/* Publication navigation and section headings. */
 .home-publications-shortcut { margin: 0; }
 .home-publications-shortcut > a { display: inline-flex; align-items: center; gap: 14px; min-height: 44px; color: var(--indigo); font-size: 14px; text-decoration: underline; text-decoration-color: #b9b0cf; }
 .publication-top-link { display: flex; flex-wrap: wrap; gap: 4px 30px; margin-top: 0; margin-bottom: 25px; }
@@ -823,12 +823,16 @@ html:not(.js) .publication-search-tools .search-field, html:not(.js) .publicatio
 .home-guiding-question .classification-intro .guiding-work-meta { font-size: 12px; line-height: 1.7; color: var(--muted); }
 .guiding-work-links { display: flex; flex-wrap: wrap; gap: 4px 24px; }
 .guiding-work-links .text-link { font-size: 12px; gap: 13px; }
-.bibliography-group-label { color: var(--muted); font-size: 12px; letter-spacing: .04em; margin: 12px 0 0; }
-.ai-publications { margin-top: 40px; padding-top: 31px; border-top: 2px solid var(--line); scroll-margin-top: 32px; }
-.ai-publications .section-heading { align-items: flex-end; margin-bottom: 20px; }
-.ai-publications .section-heading h2 { font-size: 40px; }
+.publication-group { margin-top: 40px; padding-top: 31px; border-top: 2px solid var(--line); scroll-margin-top: 32px; }
+.publication-group .section-heading { align-items: flex-end; margin-bottom: 20px; }
+.publication-group .section-heading h2 { font-size: 40px; }
 .ai-section-description { font-size: 14px; line-height: 1.8; color: var(--muted); margin: 14px 0 8px; max-width: 750px; }
-.ai-section-count { font-size: 12px; color: var(--muted); }
+.group-count { display: block; margin-top: 7px; font-size: 13px; color: var(--muted); }
+.publication-group:first-child { border-top: 0; padding-top: 0; margin-top: 18px; }
+.publication-group .section-heading > a { gap: 10px; }
+.publication-group .year-heading { letter-spacing: -.035em; }
+#published .pub-actions > a:first-child { font-weight: 600; }
+.publication-top-link > a:hover { border-bottom-color: currentColor; color: var(--gold); }
 .ai-project { display: block; border-top: 1px solid var(--line); padding: 30px 0; scroll-margin-top: 32px; }
 .ai-project .eyebrow { margin-bottom: 15px; }
 .ai-project h3 { font: 33px/1.23 var(--serif); letter-spacing: -.02em; max-width: 1000px; margin-bottom: 17px; }
@@ -840,20 +844,25 @@ html:not(.js) .publication-search-tools .search-field, html:not(.js) .publicatio
 .ai-project .pub-actions > a, .ai-project .cite-button { font-size: 13px; }
 @media (max-width: 700px) {
   .home-publications-shortcut > a { font-size: 13px; }
-  .publication-top-link { margin-bottom: 20px; }
-  .publication-top-link > a { font-size: 23px; }
+  .publication-top-link { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 18px; margin-bottom: 20px; }
+  .publication-top-link > a { font-size: clamp(17px,5vw,22px); gap: 5px; }
+  .publication-top-link > a > span[aria-hidden] { margin-left: auto; font-size: 16px; }
   .home-guiding-question .classification-question h2 { font-size: 31px; }
   .home-guiding-question .classification-intro h3 { font-size: 28px; }
-  .ai-publications { margin-top: 28px; padding-top: 26px; }
-  .ai-publications .section-heading { align-items: flex-start; gap: 12px; }
-  .ai-publications .section-heading h2 { font-size: 35px; }
+  .publication-group { margin-top: 28px; padding-top: 26px; }
+  .publication-group .section-heading { align-items: flex-start; gap: 0; margin-bottom: 10px; }
+  .publication-group .section-heading > a { min-height: 40px; border: 0; margin-bottom: 0; }
+  .publication-group .pub-actions { gap: 0 18px; }
+  .publication-group .section-heading h2 { font-size: 35px; }
   .ai-project { padding-block: 26px; }
   .ai-project h3 { font-size: 29px; }
   .ai-project .pub-actions { gap: 5px 22px; }
   .ai-verification { padding: 12px 15px; }
 }
 @media print {
-  .publication-top-link, .ai-publications .section-heading > a { display: none; }
+  .publication-top-link, .publication-group .section-heading > a { display: none; }
+  .publication-group .section-heading { break-after: avoid; }
+  .publication-group .section-heading h2 { font-size: 21pt; }
   .ai-project h3 { font-size: 18pt; }
   .ai-project { break-inside: avoid; }
 }

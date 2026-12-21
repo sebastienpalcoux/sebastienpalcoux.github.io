@@ -16,46 +16,11 @@ Foreign Youth Talent Program, Ministry of Sciences and Technology of China, 2022
 Start-up Research Fund, Beijing Institute of Mathematical Sciences and Application, 2020-2025,
 Research Grant, Ministry of Higher Education of France, 2005-2008.
 
-PUBLICATIONS
+PUBLISHED JOURNAL ARTICLES
 Burnside-type results for fusion categories
 Sebastian Burciu and Sébastien Palcoux
 Communications in Contemporary Mathematics 29, no. 2, 2650007 (2027)
 https://arxiv.org/abs/2302.07604
-
-Depth two and fiber functors
-Mainak Ghosh and Sébastien Palcoux
-Preprint · arXiv:2611.35477
-https://arxiv.org/abs/2611.35477
-
-Grothendieck rings of near-Tambara–Yamagami fusion categories
-Jingcheng Dong, Sébastien Palcoux and Kai Wang
-Preprint · arXiv:2610.35574
-https://arxiv.org/abs/2610.35574
-
-Classification of vanishing fusion rings of rank four
-Jingcheng Dong, Sébastien Palcoux and Arnaud Plessis
-Preprint · arXiv:2610.22000
-https://arxiv.org/abs/2610.22000
-
-Triangular prism equations for near-group categories: algebraic solutions and a unitary conjecture
-Huixuan He, Zhengwei Liu, Fan Lu, Sébastien Palcoux and Yunxiang Ren
-Preprint · arXiv:2610.11652
-https://arxiv.org/abs/2610.11652
-
-Classifying Grothendieck rings of pivotal fusion categories of rank four
-Jingcheng Dong, Sébastien Palcoux and Arnaud Plessis
-Preprint · arXiv:2609.33272
-https://arxiv.org/abs/2609.33272
-
-Local Ocneanu rigidity for separable algebra objects
-Tinhinane Amina Azzouz, Mainak Ghosh and Sébastien Palcoux
-Preprint · arXiv:2609.10440
-https://arxiv.org/abs/2609.10440
-
-Sharp bounds for intervals in finite subgroup lattices
-Sébastien Palcoux and Pablo Spiga
-Preprint · arXiv:2609.10343
-https://arxiv.org/abs/2609.10343
 
 Exchange relations and Frobenius subalgebras
 Mainak Ghosh and Sébastien Palcoux
@@ -72,16 +37,6 @@ Max A. Alekseyev, Winfried Bruns, Sébastien Palcoux and Fedor V. Petrov
 Journal of Mathematical Physics 67, 081701 (2026)
 https://arxiv.org/abs/2302.01613
 
-A new criterion for integral modular categorification
-Jingcheng Dong and Sébastien Palcoux
-Preprint · arXiv:2510.10311
-https://arxiv.org/abs/2510.10311
-
-Frobenius subalgebra lattices in tensor categories
-Mainak Ghosh and Sébastien Palcoux
-Preprint · arXiv:2502.19876
-https://arxiv.org/abs/2502.19876
-
 Structure constants, Isaacs property and extended Haagerup fusion categories
 Sebastian Burciu and Sébastien Palcoux
 Communications in Algebra 53, no. 4, 1438–1452 (2025)
@@ -96,11 +51,6 @@ Interpolated family of non-group-like simple integral fusion rings of Lie type
 Zhengwei Liu, Sébastien Palcoux and Yunxiang Ren
 International Journal of Mathematics 34, no. 6, 2350030 (2023)
 https://arxiv.org/abs/2102.01663
-
-Triangular Prism Equations and Categorification
-Zhengwei Liu, Sébastien Palcoux, Yunxiang Ren and Gert Vercleyen
-Preprint · arXiv:2203.06522
-https://arxiv.org/abs/2203.06522
 
 Classification of Grothendieck rings of complex fusion categories of multiplicity one up to rank six
 Zhengwei Liu, Sébastien Palcoux and Yunxiang Ren
@@ -141,6 +91,57 @@ On Boolean intervals of finite groups
 Mamta Balodi and Sébastien Palcoux
 Journal of Combinatorial Theory, Series A 157, 49–69 (2018)
 https://arxiv.org/abs/1604.06765
+
+PREPRINTS (arXiv)
+Depth two and fiber functors
+Mainak Ghosh and Sébastien Palcoux
+Preprint · arXiv:2611.35477
+https://arxiv.org/abs/2611.35477
+
+Grothendieck rings of near-Tambara–Yamagami fusion categories
+Jingcheng Dong, Sébastien Palcoux and Kai Wang
+Preprint · arXiv:2610.35574
+https://arxiv.org/abs/2610.35574
+
+Classification of vanishing fusion rings of rank four
+Jingcheng Dong, Sébastien Palcoux and Arnaud Plessis
+Preprint · arXiv:2610.22000
+https://arxiv.org/abs/2610.22000
+
+Triangular prism equations for near-group categories: algebraic solutions and a unitary conjecture
+Huixuan He, Zhengwei Liu, Fan Lu, Sébastien Palcoux and Yunxiang Ren
+Preprint · arXiv:2610.11652
+https://arxiv.org/abs/2610.11652
+
+Classifying Grothendieck rings of pivotal fusion categories of rank four
+Jingcheng Dong, Sébastien Palcoux and Arnaud Plessis
+Preprint · arXiv:2609.33272
+https://arxiv.org/abs/2609.33272
+
+Local Ocneanu rigidity for separable algebra objects
+Tinhinane Amina Azzouz, Mainak Ghosh and Sébastien Palcoux
+Preprint · arXiv:2609.10440
+https://arxiv.org/abs/2609.10440
+
+Sharp bounds for intervals in finite subgroup lattices
+Sébastien Palcoux and Pablo Spiga
+Preprint · arXiv:2609.10343
+https://arxiv.org/abs/2609.10343
+
+A new criterion for integral modular categorification
+Jingcheng Dong and Sébastien Palcoux
+Preprint · arXiv:2510.10311
+https://arxiv.org/abs/2510.10311
+
+Frobenius subalgebra lattices in tensor categories
+Mainak Ghosh and Sébastien Palcoux
+Preprint · arXiv:2502.19876
+https://arxiv.org/abs/2502.19876
+
+Triangular Prism Equations and Categorification
+Zhengwei Liu, Sébastien Palcoux, Yunxiang Ren and Gert Vercleyen
+Preprint · arXiv:2203.06522
+https://arxiv.org/abs/2203.06522
 
 AI-ASSISTED PUBLICATIONS (HEXAGON)
 Grothendieck rings of complex fusion categories: rank 7
