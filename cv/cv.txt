@@ -17,6 +17,11 @@ Start-up Research Fund, Beijing Institute of Mathematical Sciences and Applicati
 Research Grant, Ministry of Higher Education of France, 2005-2008.
 
 PUBLICATIONS
+Burnside-type results for fusion categories
+Sebastian Burciu and Sébastien Palcoux
+Communications in Contemporary Mathematics 29, no. 2, 2650007 (2027)
+https://arxiv.org/abs/2302.07604
+
 Depth two and fiber functors
 Mainak Ghosh and Sébastien Palcoux
 Preprint · arXiv:2611.35477
@@ -76,11 +81,6 @@ Frobenius subalgebra lattices in tensor categories
 Mainak Ghosh and Sébastien Palcoux
 Preprint · arXiv:2502.19876
 https://arxiv.org/abs/2502.19876
-
-Burnside-type results for fusion categories
-Sebastian Burciu and Sébastien Palcoux
-Communications in Contemporary Mathematics, 2650007 (2025)
-https://arxiv.org/abs/2302.07604
 
 Structure constants, Isaacs property and extended Haagerup fusion categories
 Sebastian Burciu and Sébastien Palcoux
