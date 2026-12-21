@@ -216,7 +216,7 @@ https://hexagonmath.org/2611.00586
 
 Investigating the weakly group-theoretical problem for fusion categories
 Sebastian Burciu, Jingcheng Dong and Sébastien Palcoux
-Hexagon:2611.00233 · 2026 · 8 pages
+Hexagon:2611.00233 · 2026 · 11 pages
 https://hexagonmath.org/2611.00233
 
 Low-rank Grothendieck rings: an AI-assisted classification project, constructions, and open problems
