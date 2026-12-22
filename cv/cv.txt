@@ -144,83 +144,102 @@ Preprint · arXiv:2203.06522
 https://arxiv.org/abs/2203.06522
 
 AI-ASSISTED PUBLICATIONS (HEXAGON)
+Indices of Frobenius subalgebras in tensor categories
+Sebastian Burciu and Sébastien Palcoux
+Hexagon:2612.05817 · v1 · 22 December 2026 · 84 pages
+https://hexagonmath.org/2612.05817
+
+Grothendieck rings of complex fusion categories: rank 8
+Sébastien Palcoux
+Hexagon:2612.04377 · v2 · 20 December 2026 · 1,312 pages
+https://hexagonmath.org/2612.04377
+
+Categorifications of the character rings of non-abelian finite simple groups
+Sébastien Palcoux
+Hexagon:2612.04396 · v1 · 19 December 2026 · 154 pages
+https://hexagonmath.org/2612.04396
+
+Small indices and conjugacy classes in fusion categories
+Sebastian Burciu and Sébastien Palcoux
+Hexagon:2612.02929 · v2 · 22 December 2026 · 41 pages
+https://hexagonmath.org/2612.02929
+
 Grothendieck rings of complex fusion categories: rank 7
 Sébastien Palcoux
-Hexagon:2612.01766 · 2026 · 200 pages
+Hexagon:2612.01766 · v1 · 13 December 2026 · 200 pages
 https://hexagonmath.org/2612.01766
 
 Weakly integral braided fusion categories of cube-free dimension
 Tinhinane Amina Azzouz, Sebastian Burciu, Jingcheng Dong and Sébastien Palcoux
-Hexagon:2612.01778 · 2026 · 17 pages
+Hexagon:2612.01778 · v1 · 13 December 2026 · 17 pages
 https://hexagonmath.org/2612.01778
 
 Frobenius divisibility for fusion categories and their module categories
-Sebastian Burciu and Sébastien Palcoux
-Hexagon:2612.01644 · 2026 · 33 pages
+Sebastian Burciu, Sébastien Palcoux and Ce Shen
+Hexagon:2612.01644 · v4 · 16 December 2026 · 40 pages
 https://hexagonmath.org/2612.01644
 
 The Morita class of the Fibonacci Hecke category of type A₃
 Huixuan He, Zhengwei Liu and Sébastien Palcoux
-Hexagon:2612.01445 · 2026 · 26 pages
+Hexagon:2612.01445 · v2 · 12 December 2026 · 26 pages
 https://hexagonmath.org/2612.01445
 
 Noncommutative Grothendieck rings of complex fusion categories: rank 7
 Sébastien Palcoux
-Hexagon:2612.01122 · 2026 · 45 pages
+Hexagon:2612.01122 · v1 · 10 December 2026 · 45 pages
 https://hexagonmath.org/2612.01122
 
 Riemann hypothesis in tensor categories: A fixed-field Robin bound for fusion categories
 Mainak Ghosh and Sébastien Palcoux
-Hexagon:2612.00332 · 2026 · 25 pages
+Hexagon:2612.00332 · v3 · 4 December 2026 · 25 pages
 https://hexagonmath.org/2612.00332
 
 Permutation algebras in fusion categories and weak group-theoreticity
 Sébastien Palcoux
-Hexagon:2612.00061 · 2026 · 44 pages
+Hexagon:2612.00061 · v2 · 1 December 2026 · 44 pages
 https://hexagonmath.org/2612.00061
 
 Grothendieck rings of complex fusion categories: rank 6
 Sébastien Palcoux
-Hexagon:2611.01078 · 2026 · 98 pages
+Hexagon:2611.01078 · v3 · 13 December 2026 · 98 pages
 https://hexagonmath.org/2611.01078
 
 Grothendieck rings of complex fusion categories: rank 5
 Sébastien Palcoux
-Hexagon:2611.00986 · 2026 · 30 pages
+Hexagon:2611.00986 · v3 · 13 December 2026 · 30 pages
 https://hexagonmath.org/2611.00986
 
 Grothendieck rings of complex fusion categories: rank 4
 Jingcheng Dong, Sébastien Palcoux and Arnaud Plessis
-Hexagon:2611.00645 · 2026 · 11 pages
+Hexagon:2611.00645 · v3 · 13 December 2026 · 11 pages
 https://hexagonmath.org/2611.00645
 
 Grothendieck rings of complex fusion categories: rank 3
 Sébastien Palcoux
-Hexagon:2611.00642 · 2026 · 4 pages
+Hexagon:2611.00642 · v2 · 13 December 2026 · 4 pages
 https://hexagonmath.org/2611.00642
 
 Grothendieck rings of complex fusion categories: rank 2
 Sébastien Palcoux
-Hexagon:2611.00641 · 2026 · 2 pages
+Hexagon:2611.00641 · v2 · 13 December 2026 · 2 pages
 https://hexagonmath.org/2611.00641
 
 Invariant tensor dimensions as Hamburger moments
 Teo Banica and Sébastien Palcoux
-Hexagon:2611.00603 · 2026 · 50 pages
+Hexagon:2611.00603 · v1 · 18 November 2026 · 50 pages
 https://hexagonmath.org/2611.00603
 
 A Universal Square-Root-of-Six Bound for Kissing Numbers
 Sébastien Palcoux
-Hexagon:2611.00586 · 2026 · 6 pages
+Hexagon:2611.00586 · v1 · 18 November 2026 · 6 pages
 https://hexagonmath.org/2611.00586
 
 Investigating the weakly group-theoretical problem for fusion categories
 Sebastian Burciu, Jingcheng Dong and Sébastien Palcoux
-Hexagon:2611.00233 · 2026 · 11 pages
+Hexagon:2611.00233 · v5 · 18 December 2026 · 11 pages
 https://hexagonmath.org/2611.00233
 
 Low-rank Grothendieck rings: an AI-assisted classification project, constructions, and open problems
 Sébastien Palcoux
-Hexagon:2610.00300 · 2026 · 4 pages
+Hexagon:2610.00300 · v2 · 26 October 2026 · 4 pages
 https://hexagonmath.org/2610.00300
-
