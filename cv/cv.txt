@@ -144,6 +144,16 @@ Preprint · arXiv:2203.06522
 https://arxiv.org/abs/2203.06522
 
 AI-ASSISTED PUBLICATIONS (HEXAGON)
+Local integrality and Brauer theory for modular categories
+Sébastien Palcoux
+Hexagon:2612.06459 · v1 · 23 December 2026 · 50 pages
+https://hexagonmath.org/2612.06459
+
+New rank-eight fusion categories from new supertransitive subfactors
+Sébastien Palcoux
+Hexagon:2612.06441 · v1 · 23 December 2026 · 20 pages
+https://hexagonmath.org/2612.06441
+
 Indices of Frobenius subalgebras in tensor categories
 Sebastian Burciu and Sébastien Palcoux
 Hexagon:2612.05817 · v1 · 22 December 2026 · 84 pages
