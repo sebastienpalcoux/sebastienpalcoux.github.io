@@ -16,5 +16,5 @@ The former `/ai-assisted/` page redirects to the Publications subsection, preser
 
 The independent classification website under `/grothendieck-ring-classification/` retains its own repository and publishing configuration. All course materials, historical resources, and regular publication records are retained.
 
-Use permanent Hexagon record URLs without version suffixes in links and citations. Use the date marked Current in the Hexagon version history for each displayed version. Refresh the version, date, page count, PDF and source links on revision. Use the main branch of the classification repository for the catalogues and verification packages.
+The seven rank classifications and the subfactor paper link to the cited Hexagon versions in Publications, the text CV and BibTeX. Their PDF and source links use the same identifiers. Other entries retain permanent record URLs. The date shown for each version follows the Hexagon version history or the UTC submission date for a reserved version. Refresh the version, date, page count, PDF and source links on revision. Use the main branch of the classification repository for the catalogues and verification packages.
 

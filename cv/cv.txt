@@ -152,7 +152,7 @@ https://hexagonmath.org/2612.06459
 New rank-eight fusion categories from new supertransitive subfactors
 Sébastien Palcoux
 Hexagon:2612.06441 · v3 · 27 December 2026 · 31 pages
-https://hexagonmath.org/2612.06441
+https://hexagonmath.org/2612.06441v3
 
 Indices of Frobenius subalgebras in tensor categories
 Sebastian Burciu and Sébastien Palcoux
@@ -162,7 +162,7 @@ https://hexagonmath.org/2612.05817
 Grothendieck rings of complex fusion categories: rank 8
 Sébastien Palcoux and Kai Wang
 Hexagon:2612.04377 · v4 · 27 December 2026 · 2,207 pages
-https://hexagonmath.org/2612.04377
+https://hexagonmath.org/2612.04377v4
 
 Categorifications of the character rings of non-abelian finite simple groups
 Sébastien Palcoux
@@ -177,7 +177,7 @@ https://hexagonmath.org/2612.02929
 Grothendieck rings of complex fusion categories: rank 7
 Sébastien Palcoux
 Hexagon:2612.01766 · v3 · 27 December 2026 · 193 pages
-https://hexagonmath.org/2612.01766
+https://hexagonmath.org/2612.01766v3
 
 Weakly integral braided fusion categories of cube-free dimension
 Tinhinane Amina Azzouz, Sebastian Burciu, Jingcheng Dong and Sébastien Palcoux
@@ -212,27 +212,27 @@ https://hexagonmath.org/2612.00061
 Grothendieck rings of complex fusion categories: rank 6
 Sébastien Palcoux
 Hexagon:2611.01078 · v5 · 27 December 2026 · 95 pages
-https://hexagonmath.org/2611.01078
+https://hexagonmath.org/2611.01078v5
 
 Grothendieck rings of complex fusion categories: rank 5
 Sébastien Palcoux
 Hexagon:2611.00986 · v5 · 27 December 2026 · 29 pages
-https://hexagonmath.org/2611.00986
+https://hexagonmath.org/2611.00986v5
 
 Grothendieck rings of complex fusion categories: rank 4
 Jingcheng Dong, Sébastien Palcoux and Arnaud Plessis
 Hexagon:2611.00645 · v5 · 27 December 2026 · 12 pages
-https://hexagonmath.org/2611.00645
+https://hexagonmath.org/2611.00645v5
 
 Grothendieck rings of complex fusion categories: rank 3
 Sébastien Palcoux
 Hexagon:2611.00642 · v4 · 27 December 2026 · 4 pages
-https://hexagonmath.org/2611.00642
+https://hexagonmath.org/2611.00642v4
 
 Grothendieck rings of complex fusion categories: rank 2
 Sébastien Palcoux
 Hexagon:2611.00641 · v4 · 27 December 2026 · 2 pages
-https://hexagonmath.org/2611.00641
+https://hexagonmath.org/2611.00641v4
 
 Invariant tensor dimensions as Hamburger moments
 Teo Banica and Sébastien Palcoux
