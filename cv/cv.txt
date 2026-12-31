@@ -105,7 +105,7 @@ https://arxiv.org/abs/2610.35574
 
 Classification of vanishing fusion rings of rank four
 Jingcheng Dong, Sébastien Palcoux and Arnaud Plessis
-Preprint · arXiv:2610.22000
+Preprint · arXiv:2610.22000 · v3 · 29 December 2026 · 17 pages
 https://arxiv.org/abs/2610.22000
 
 Triangular prism equations for near-group categories: algebraic solutions and a unitary conjecture
@@ -113,9 +113,9 @@ Huixuan He, Zhengwei Liu, Fan Lu, Sébastien Palcoux and Yunxiang Ren
 Preprint · arXiv:2610.11652
 https://arxiv.org/abs/2610.11652
 
-Classifying Grothendieck rings of pivotal fusion categories of rank four
+Classifying Grothendieck rings of fusion categories of rank four
 Jingcheng Dong, Sébastien Palcoux and Arnaud Plessis
-Preprint · arXiv:2609.33272
+Preprint · arXiv:2609.33272 · v3 · 29 December 2026 · 20 pages
 https://arxiv.org/abs/2609.33272
 
 Local Ocneanu rigidity for separable algebra objects
